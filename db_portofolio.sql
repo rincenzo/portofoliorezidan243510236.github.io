@@ -1,10 +1,3 @@
--- =============================================================================
--- db_portofolio.sql
--- Skema database untuk Web Portofolio - Fathir Alfahrezy (243510668 / 4G)
--- Import file ini lewat phpMyAdmin (tab "Import") atau lewat terminal:
---   mysql -u root -p < db_portofolio.sql
--- =============================================================================
-
 CREATE DATABASE IF NOT EXISTS db_portofolio
   CHARACTER SET utf8mb4
   COLLATE utf8mb4_general_ci;
